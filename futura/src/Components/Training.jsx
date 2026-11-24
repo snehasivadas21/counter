@@ -155,116 +155,54 @@ import React from 'react'
 // }
 // export default App;
 
-// import {useState} from "react";
-
-// function App(){
-//     const [arr,setArr] = useState([])
-//     const [text,setText] = useState("")
-//     const [editIndex,setEditIndex] = useState(null);
-
-//     const handleAdd =()=>{
-//         if(text.trim()!==""){
-//             setArr([...arr,text.trim()])
-//             setText("")
-//         }
-//     }
-
-//     const handleEdit = (index) => {
-//         setText(arr[index]);
-//         setEditIndex(index);
-//     }
-
-//     const handleUpdate = () =>{
-//         if (text.trim()!== ""){
-//             const update = [...arr];
-//             update[editIndex] =  text.trim();
-
-//             setArr(update);
-//             setText("");
-//             setEditIndex(null);
-//         }
-//     }
-
-//     const handleDelete = (index) =>{
-//         const confirmDelete = window.confirm("Are you sure you want to delete this item?");
-
-//         if (confirmDelete) {
-//            const update = arr.filter((_,i)=>i!=index)
-//            setArr(update)
-//         }    
-//     }
-//     return (
-//         <>
-//             <input type="text"  value={text} onChange={(e)=>setText(e.target.value)}/>
-//             {editIndex === null ? (
-//                <button onClick={handleAdd}>add</button>
-//             ):(
-//                 <button onClick={handleUpdate}>update</button>
-//             )}
-//             <ul>
-//                 {arr.map((item,index)=>(
-//                 <li key={index}>
-//                     {item}
-//                     <button onClick={()=>handleEdit(index)}>Edit</button>
-//                     <button onClick={()=>handleDelete(index)}>delete</button>
-//                 </li>
-//                 ))}
-//             </ul>
-            
-//         </>
-//     )
-    
-// }
-// export default App;
-
 // usereducer
-import { useReducer } from "react";
+// import { useReducer } from "react";
 
-function reducer(state, action) {
-  switch (action.type) {
-    case "INCREMENT":
-      return { count: state.count + 1 };
+// function reducer(state, action) {
+//   switch (action.type) {
+//     case "INCREMENT":
+//       return { count: state.count + 1 };
 
-    case "DECREMENT":
-      return { count: state.count - 1 };
+//     case "DECREMENT":
+//       return { count: state.count - 1 };
 
-    case "RESET":
-      return {count : 0};
+//     case "RESET":
+//       return {count : 0};
 
-    default:
-      return state;
-  }
-}
+//     default:
+//       return state;
+//   }
+// }
 
-function App() {
-  const [state, dispatch] = useReducer(
-    reducer,
-    {count : 0}
-  );
+// function App() {
+//   const [state, dispatch] = useReducer(
+//     reducer,
+//     {count : 0}
+//   );
 
-  return (
-    <div>
-      <h2>Count: {state.count}</h2>
-      {state.count <=10 && (
-      <button onClick={() => dispatch({ type: "INCREMENT" })}>
-        Increase
-      </button>
-      )}
+//   return (
+//     <div>
+//       <h2>Count: {state.count}</h2>
+//       {state.count <=10 && (
+//       <button onClick={() => dispatch({ type: "INCREMENT" })}>
+//         Increase
+//       </button>
+//       )}
       
-      {state.count >0 && (
-      <button onClick={() => dispatch({ type: "DECREMENT" })}>
-        Decrease
-      </button>
-      )}
+//       {state.count >0 && (
+//       <button onClick={() => dispatch({ type: "DECREMENT" })}>
+//         Decrease
+//       </button>
+//       )}
 
-      <button onClick={() => dispatch({ type: "RESET" })}>
-        Reset
-      </button>
-    </div>
-  );
-}
+//       <button onClick={() => dispatch({ type: "RESET" })}>
+//         Reset
+//       </button>
+//     </div>
+//   );
+// }
 
-export default App;
+// export default App;
 
 // usememo
 // import {useState,useMemo} from "react";

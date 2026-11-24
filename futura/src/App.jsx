@@ -8,7 +8,7 @@
 
 // function App() {
 //   return (
-//     <div>
+//     <>
 //       <Navbar/>
 //       <Basics/>
 //       <Welcome/>
@@ -16,7 +16,7 @@
 //       <StudentCard/>
 //       <Parent/>
 //       <Footer/>
-//     </div>
+//     </>
 //   )
 
 // }
@@ -25,7 +25,7 @@
 import React, { useState } from 'react'
 import {Routes,Route} from "react-router-dom";
 
-import Navbar from "./Components/Navbar";
+import {Navbar} from "./Components/Navbar";
 import Home from "./pages/Home";
 import Register from './pages/Register';
 import StudentDetails from './pages/StudentDetails';

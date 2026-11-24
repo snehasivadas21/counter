@@ -28,7 +28,6 @@ function Register({setStudent}) {
   return (
 
     <div>
-        <h1>Student Registration</h1>
         <form onSubmit={handleSubmit}>
             <input type="text" name='name' placeholder='enter name' value={formData.name} onChange={handleChange} />
             <br /><br />
@@ -37,8 +36,8 @@ function Register({setStudent}) {
             <select name="course" value={formData.course} onChange={handleChange}>
                 <option value="">Select course</option>
                 <option value="React">react</option>
-                <option value="React">django</option>
-                <option value="React">python</option>
+                <option value="Django">django</option>
+                <option value="Python">python</option>
             </select>
             <br /><br />
             <button type='submit'>Register</button>

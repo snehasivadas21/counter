@@ -7,7 +7,7 @@ function StudentDetails({student}) {
   return (
     <div>
         <h1>Registration Successful</h1>
-        <h3>Details</h3>
+        <h3> Student Details</h3>
         <p>{student.name}</p>
         <p>{student.email}</p>
         <p>{student.course}</p>
