@@ -1,29 +1,29 @@
-// import {useDispatch,useSelector} from "react-redux"
-// import { decrement, increment } from './features/Slice'
+import {useDispatch,useSelector} from "react-redux"
+import { decrement, increment } from './features/Slice'
 
-import { useState } from "react";
-import { useDispatch, useSelector } from "react-redux";
-import { add, sub ,reset } from "./features/Slice";
+// import { useState } from "react";
+// import { useDispatch, useSelector } from "react-redux";
+// import { add, sub ,reset } from "./features/Slice";
 
 // import { useState } from "react";
 // import { useDispatch, useSelector } from "react-redux";
 // import { addItem } from "./features/Slice";
 
 
-// function App() {
-//   const count=useSelector((state)=>state.counter.value)
-//   const dispatch= useDispatch()
+function App() {
+  const count=useSelector((state)=>state.counter.value)
+  const dispatch= useDispatch()
 
-//   return (
-//     <div>
-//       <h2>{count}</h2>
-//       <button onClick={()=>dispatch(increment())}>+</button>
-//       <button onClick={()=>dispatch(decrement())}>-</button>
-//     </div>
-//   )
-// }
+  return (
+    <div>
+      <h2>{count}</h2>
+      <button onClick={()=>dispatch(increment())}>+</button>
+      <button onClick={()=>dispatch(decrement())}>-</button>
+    </div>
+  )
+}
 
-// export default App
+export default App;
 
 // function ItemList(){
 //   const [input,setInput]=useState('')
